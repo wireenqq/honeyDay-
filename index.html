@@ -1,23 +1,41 @@
-<!doctype>
+<!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Интерактивное меню ресторана HoneyDay" />
-    <title>HoneyDay — Меню</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main class="menu-page">
-      <header class="menu-header">
-        <p class="eyebrow">HoneyDay</p>
-        <h1>Наше меню</h1>
-        <span class="title-underline" aria-hidden="true"></span>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HoneyDay — ресторан и банкетная площадка на территории глэмпинга Терруар. Часы работы и отзывы на Яндекс.Картах." />
+  <meta name="theme-color" content="#4b2929" />
+  <title>HoneyDay — Яндекс Отзывы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mr+Dafoe&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="phone-frame" aria-label="HoneyDay — информация о ресторане">
+    <div class="dynamic-island" aria-hidden="true"><span></span><span></span><span></span></div>
+
+    <section class="card">
+      <header class="logo">
+        <h1>HoneyDay</h1>
+        <p class="sub">
+          Ресторан и банкетная площадка на территории глэмпинга
+          <a href="https://terruarhome.ru/?utm_source=yandex&utm_medium=cpc&utm_term=---autotargeting&utm_campaign=search-brand-custom-709627616&utm_content=__v3%7C%7C1909081659204592914%7C%7C205747988743%7C%7C---autotargeting%7C%7C1%7C%7Cpremium%7C%7Cnone%7C%7Csearch%7C%7Cno%7C%7C709627616%7C%7C5747988743&calltouch_tm=yd_c%3A709627616_gb%3A5747988743_ad%3A1909081659204592914_ph%3A205747988743_st%3Asearch_pt%3Apremium_p%3A1_s%3Anone_dt%3Adesktop_reg%3A162779_ret%3A205747988743_apt%3Anone&etext=2202.0GLYv4RKloAWD8ToXfAWRiNA5E0hRcRagJkbjOHXkYJyb29hamFubGZ1a2xlcXp3.7435f71b6531d57be1c36df9cac2ab54db0b19e0&yclid=4247907681065762815&varcat=" target="_blank" rel="noopener noreferrer">Терруар</a>
+        </p>
       </header>
 
-      <nav class="categories" aria-label="Категории меню"></nav>
-      <section class="menu-grid" aria-live="polite"></section>
-    </main>
-    <script src="script.js"></script>
-  </body>
+      <div class="divider" aria-hidden="true"></div>
+      <p class="work-hours" aria-label="Часы работы: с 9 утра до 10 вечера">09:00 — 22:00</p>
+
+      <div class="btn-group">
+        <a class="btn btn-reviews" href="https://yandex.ru/maps/org/khani_dey/122275729953?si=086p4jphptwurpqpncprycybtm" target="_blank" rel="noopener noreferrer">Отзывы</a>
+      </div>
+
+      <footer class="maps-block">
+        <p>Оставьте свой отзыв на Яндекс.Картах</p>
+        <a class="restaurant-link" href="https://honey-day.ru/" target="_blank" rel="noopener noreferrer">Посетите наш <strong>сайт</strong> ресторана</a>
+      </footer>
+    </section>
+  </main>
+</body>
 </html>
